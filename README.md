@@ -1,2 +1,2 @@
 # grow-a-pet
-Grow a Garden is a popular Roblox farming simulator where players plant seeds, grow crops, harvest fruits, earn coins, and expand their gardens. Featuring rare plants, mutations, pets, weather events, trading, seasonal updates, and multiplayer interaction, it offers a fun and rewarding farming experience with endless progression possibilities.
+Grow a Pet is a Roblox pet-raising simulator where players buy eggs, water them, hatch unique pets, earn coins, and expand their gardens. Featuring rare pets, special mutations, egg varieties, resource collection, pet trading, garden upgrades, and special events, it offers an engaging experience full of discovery and progression.
